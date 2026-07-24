@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+# ML Model files
+*.pkl
+
+# Database
+*.db
+
+# Dataset (optional)
+# crime_data.csv
